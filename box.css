@@ -1,0 +1,126 @@
+/* General Layout & Background Setup */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fde2e4; /* Light pink outer background */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Header Style */
+.title {
+    font-size: 2.5rem;
+    color: #000;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+/* White Container Card */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 40px;
+    width: 850px;
+    max-width: 90%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    box-sizing: border-box;
+}
+
+/* Logo Styling (Left Side) */
+.logo-group {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+}
+
+/* Form Styling (Right Side) */
+.form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Input Labels */
+label {
+    font-weight: bold;
+    color: #333333;
+    font-size: 0.95rem;
+}
+
+/* Required Asterisk (*) */
+.sign {
+    color: #ff4d4d;
+    margin-left: 3px;
+}
+
+/* Input Fields & Textarea styling */
+.sms {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e2b659; /* Golden/Amber border tint */
+    border-radius: 6px;
+    font-size: 1rem;
+    color: #333;
+    box-sizing: border-box;
+    outline: none;
+    background-color: #fff;
+}
+
+.sms:focus {
+    border-color: #d19a2a;
+    box-shadow: 0 0 5px rgba(226, 182, 89, 0.5);
+}
+
+textarea.sms {
+    resize: none;
+    font-family: inherit;
+}
+
+/* Send Button Styling */
+.login {
+    background-color: #e2b659; /* Amber/Golden color */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 0;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 140px;
+    align-self: center; /* Centers the button inside the form */
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.login:hover {
+    background-color: #d19a2a;
+}
+
+/* Responsive Mobile Layout */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    .form {
+        width: 100%;
+        text-align: left;
+    }
+}

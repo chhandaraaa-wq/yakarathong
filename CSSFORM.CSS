@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+Form{
+    width: 400px;
+    background-color: rgb(207, 53, 156);
+    margin: auto;
+    padding: 30px;
+    margin-top: 80px;
+    text-align: center;
+    border-radius: 10px;
+}
+.pad-logo{ 
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+.Ra{
+    font-size: 24px;
+    font-family: khmer os muol light;
+}
+.Dos{
+    font-size: 16x;
+}
+.fill{
+    width: 100px;
+    border-radius: 10px;
+    padding: 6px 10px;
+    border: 1px solid yellowgreen;
+    outline: none;
+    margin-top: 20px;
+}
+.label{
+    text-align: left;
+    display: block;
+    margin: left 15px;
+    color: blue;
+}
+.login{
+    width:100%
+    boder-radius: 12px;
+    padding: 6px 12px;
+    background-color: red;
+    color:white;
+    boder: none;
+}
+.button{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.button{
+    width: 30%;
+    padding: 4px 8px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 12px;
+    cursor: pointer;
+}
+.btn-1{
+    background-color: aqua;
+    color: blue;
+}
+btn-2{
+    background-color: aqua;
+    color: blue;
+}
+btn-2:hover{
+    background-color: bisque;
+}
+.foot{
+    margin-top: 20px;
+    font-size: 16px;
+}

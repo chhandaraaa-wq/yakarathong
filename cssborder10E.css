@@ -1,0 +1,75 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: floralwhite;
+    box-sizing: border-box;
+}
+.box background-color: rgb(250, 247, 247);
+    border: 1px solid box{rgb(126, 121, 101);
+    border-radius: 16px;
+    padding: 30px;
+    width: 320px;
+    text-align: center;
+    margin: auto;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px black
+}
+.dara{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border: 3px solid royalblue;
+    border-radius: 50%
+}
+.name{
+    font-size: 20px;
+    font-weight: 700;
+    color: grey;
+    margin: 0 0 4px 0;
+    font-family: khmer os moul light;
+}
+.profile{
+    font-size: 14x;
+    color: cadetblue;
+    font-weight: 600;
+
+}
+.bio{
+    font-size: 13px;
+    color: cadetblue;
+    font-family: khmer os siemreap;
+}
+.button{
+    display: flex;
+    gap: 10px;
+}
+.btn{
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 0;
+    width:100%;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+.btn-first{
+    background-color: cornflowerblue;
+    color: azure;
+    border: 1px solid cornflowerblue;
+}
+.btn-first:hover{
+    background-color: cornflowerblue;
+    border-color: cornflowerblue;
+}
+.btn-second{
+    background-color: aliceblue;
+    color: slategray;
+    border: 1px solid cornsilk;
+}
+.btn-second:hover{
+    background-color: aliceblue;
+    border-color: cadetblue;
+    color: dimgrey;
+}
+.btn:hover{
+    cursor: pointer;
+}
